@@ -5,21 +5,21 @@
 class BitbucketMcp < Formula
   desc "An MCP server for interacting with Bitbucket via AI agents."
   homepage "https://github.com/FabianSchurig/bitbucket-cli"
-  version "0.22.0"
+  version "0.22.1"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.0/bb-mcp_0.22.0_darwin_amd64.tar.gz"
-      sha256 "5ff86a4df8da1b981ca996ad99b3550ca393cf8805c348e6f044e96ea50b70f5"
+      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-mcp_0.22.1_darwin_amd64.tar.gz"
+      sha256 "bb43cf8b922b2818d636c6b7b8d7f56d675b2f00f81f376163b23d66f48b8baa"
 
       define_method(:install) do
         bin.install "bb-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.0/bb-mcp_0.22.0_darwin_arm64.tar.gz"
-      sha256 "d944e7e85d89c050182244149286cc9dd01239a4fff40f60d6a39d71070f2374"
+      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-mcp_0.22.1_darwin_arm64.tar.gz"
+      sha256 "e4f6a834136ba96088180598958960f65ddfb9c96a2aae5f7392c4a2673fc4f3"
 
       define_method(:install) do
         bin.install "bb-mcp"
@@ -29,15 +29,15 @@ class BitbucketMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.0/bb-mcp_0.22.0_linux_amd64.tar.gz"
-      sha256 "fbaac3f89236b55c21892c675c7f08432fd2599a2900b77dafa65548d9594c95"
+      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-mcp_0.22.1_linux_amd64.tar.gz"
+      sha256 "9ba8b666ac52d8c6350bdbd04a89afa9d3ba3991f94a4ab0168ff910d2c7ffd5"
       define_method(:install) do
         bin.install "bb-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.0/bb-mcp_0.22.0_linux_arm64.tar.gz"
-      sha256 "cfaf6dc11c96de435fa0e9af04b72daf9035861ddafe91cfa8ce12ba4c11cbc8"
+      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-mcp_0.22.1_linux_arm64.tar.gz"
+      sha256 "6fdb00f2e2ed6b6d1953d6577930e2a21997fb3d04b56b596af745cf44d1effd"
       define_method(:install) do
         bin.install "bb-mcp"
       end
