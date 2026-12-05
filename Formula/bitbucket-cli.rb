@@ -5,21 +5,21 @@
 class BitbucketCli < Formula
   desc "A CLI tool for interacting with Bitbucket."
   homepage "https://github.com/FabianSchurig/bitbucket-cli"
-  version "0.22.1"
+  version "0.23.0"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-cli_0.22.1_darwin_amd64.tar.gz"
-      sha256 "5125c148f419567edc265d75269f263234f63ded97e17d2f09d8b456706c80eb"
+      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.0/bb-cli_0.23.0_darwin_amd64.tar.gz"
+      sha256 "482b5391d768ed3130b18c063be8e96a689baf2525adf97d82213becac4d2e4f"
 
       define_method(:install) do
         bin.install "bb-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-cli_0.22.1_darwin_arm64.tar.gz"
-      sha256 "eb50c7c4346fdfff6ed27ba611226fe40c99dec39ec44bd497ff840efc093f18"
+      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.0/bb-cli_0.23.0_darwin_arm64.tar.gz"
+      sha256 "eb64428ac8b99ded3ae03861eb4c41b03413971cf42135935a51a78fe5c09f96"
 
       define_method(:install) do
         bin.install "bb-cli"
@@ -29,15 +29,15 @@ class BitbucketCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-cli_0.22.1_linux_amd64.tar.gz"
-      sha256 "bf7604efe40bc54886548d1e9fac99c09238ef2238e20afe798f9ff71b6d40f2"
+      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.0/bb-cli_0.23.0_linux_amd64.tar.gz"
+      sha256 "b732ed7e27ea226ef1203bf465c959210bf5ceff99cdb245bebfc1e0e5c15fcb"
       define_method(:install) do
         bin.install "bb-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-cli_0.22.1_linux_arm64.tar.gz"
-      sha256 "b7412af25b33a733d20a172e6788acb9c3e2280eb744b3c39120b3482233f66a"
+      url "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.0/bb-cli_0.23.0_linux_arm64.tar.gz"
+      sha256 "ffd86c741dc4342774c11808fd93e005221a2c21510747d6c18c0aec8f8644ca"
       define_method(:install) do
         bin.install "bb-cli"
       end
